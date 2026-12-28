@@ -52,7 +52,6 @@ export default function Header({
     <>
       <header className="topbar">
         <div className="topbar-inner">
-
           {/* Brand */}
           <button
             className="brand-btn"
@@ -89,7 +88,6 @@ export default function Header({
 
           {/* Header Actions */}
           <div className="topbar-actions">
-
             {/* Search */}
             <div className="search-wrap">
               <SearchIcon
@@ -164,7 +162,6 @@ export default function Header({
             >
               <MenuIcon size={20} />
             </button>
-
           </div>
         </div>
       </header>
@@ -179,7 +176,6 @@ export default function Header({
             className="mobile-nav-drawer"
             onClick={(e) => e.stopPropagation()}
           >
-
             {/* Mobile Header */}
             <div
               style={{
@@ -300,11 +296,9 @@ export default function Header({
                 support@stepandstyle.so
               </div>
             </div>
-
           </div>
         </div>
       )}
     </>
   );
 }
-git init
