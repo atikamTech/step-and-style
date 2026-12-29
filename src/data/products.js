@@ -1,4 +1,5 @@
-export const WHATSAPP_NUMBER = "252610000000"; // Beddel lambarkaaga WhatsApp-ka
+export const WHATSAPP_NUMBER = "252614946442"; // Lambarka WhatsApp-ka (international format)
+export const WHATSAPP_DISPLAY = "+252 61 494 6442";
 
 export const CATEGORIES = [
   "Men's Shoes",

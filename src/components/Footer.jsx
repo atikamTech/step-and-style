@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useCart } from "../context/CartContext";
-import { CATEGORIES, WHATSAPP_NUMBER } from "../data/products";
+import { CATEGORIES, WHATSAPP_DISPLAY, WHATSAPP_NUMBER } from "../data/products";
 import {
   BrandMark,
   FacebookIcon,
@@ -145,7 +145,7 @@ export default function Footer({ setSelectedCategory }) {
                 <MapPinIcon size={15} /> Maka Al-Mukarama Rd, Mogadishu
               </span>
               <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                <PhoneIcon size={15} /> +252 61 000 0000
+                <PhoneIcon size={15} /> {WHATSAPP_DISPLAY}
               </span>
               <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
                 <MailIcon size={15} /> support@stepandstyle.so

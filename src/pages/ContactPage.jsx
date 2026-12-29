@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { useCart } from "../context/CartContext";
-import { FAQS } from "../data/products";
+import { FAQS, WHATSAPP_DISPLAY, WHATSAPP_NUMBER } from "../data/products";
 
 import {
   CheckCircleIcon,
@@ -12,10 +12,6 @@ import {
   PhoneIcon,
   WhatsAppIcon,
 } from "../components/Icons";
-
-// WHATSAPP NUMBER
-// International format: Somalia +252
-const WHATSAPP_NUMBER = "252617711467";
 
 const QUICK_TOPICS = [
   "Waxaan rabaa cabbirka (size) kabaha",
@@ -271,7 +267,7 @@ ${msg}`;
                     marginTop: 2,
                   }}
                 >
-                  +252 61 771 1467
+                  {WHATSAPP_DISPLAY}
                 </div>
 
                 <a
@@ -403,7 +399,7 @@ ${msg}`;
                   color: "rgba(243,236,224,.65)",
                 }}
               >
-                WhatsApp: +252 61 771 1467
+                WhatsApp: {WHATSAPP_DISPLAY}
               </div>
             </div>
           </div>

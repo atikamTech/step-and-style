@@ -1,6 +1,15 @@
 import { useState } from "react";
 import { BrandMark } from "../components/Icons";
 
+function readUsers() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("stepStyleUsers") || "[]");
+    return Array.isArray(saved) ? saved : [];
+  } catch {
+    return [];
+  }
+}
+
 export default function AuthPage({ onLogin }) {
   const [mode, setMode] = useState("login");
   const [name, setName] = useState("");
@@ -13,10 +22,11 @@ export default function AuthPage({ onLogin }) {
   const submit = (event) => {
     event.preventDefault();
     setError("");
-    const users = JSON.parse(localStorage.getItem("stepStyleUsers") || "[]");
+    const users = readUsers();
     const cleanEmail = email.trim().toLowerCase();
 
     if (mode === "register") {
+      if (!name.trim()) return setError("Fadlan geli magacaaga.");
       if (password.length < 6) return setError("Password-ku waa inuu ugu yaraan 6 xaraf ahaadaa.");
       if (password !== confirm) return setError("Labada password isma laha.");
       if (users.some((user) => user.email === cleanEmail)) return setError("Email-kan horay ayaa loo diiwaangeliyey.");

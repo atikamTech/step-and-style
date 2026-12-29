@@ -3256,3 +3256,39 @@ h4 {
 .auth-panel{display:flex;align-items:center;justify-content:center;padding:50px 28px}.auth-form-wrap{width:min(100%,440px)}.auth-form-wrap>.eyebrow{margin-bottom:13px}.auth-form-wrap h2{font:600 clamp(34px,4vw,45px)/1.1 var(--font-display);letter-spacing:-.03em}.auth-intro{color:var(--muted);font-size:14px;margin:12px 0 28px}.auth-tabs{display:grid;grid-template-columns:1fr 1fr;padding:5px;background:#f0e8dd;border-radius:10px;margin-bottom:25px}.auth-tabs button{border:0;background:transparent;border-radius:7px;padding:11px 8px;color:var(--muted);font-weight:700;font-size:13px;cursor:pointer}.auth-tabs button.selected{background:#fff;color:var(--ink);box-shadow:var(--shadow-sm)}.auth-form{display:flex;flex-direction:column;gap:17px}.auth-form label{display:flex;flex-direction:column;gap:8px;font-size:12px;font-weight:800;color:var(--ink-soft)}.auth-form input{width:100%;height:49px;border:1px solid var(--beige-border);border-radius:8px;background:#fff;padding:0 14px;outline:none;color:var(--ink);font-size:13px;transition:border-color .2s,box-shadow .2s}.auth-form input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,139,74,.13)}.auth-password{position:relative}.auth-password input{padding-right:65px}.auth-password button{position:absolute;right:12px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--cognac);font-weight:800;font-size:11px;cursor:pointer}.auth-submit{height:51px;margin-top:4px;border:0;border-radius:8px;background:var(--gold-gradient);color:#fff;font-weight:800;font-size:14px;cursor:pointer;box-shadow:var(--shadow-gold);display:flex;align-items:center;justify-content:center;gap:14px;transition:transform .2s}.auth-submit:hover{transform:translateY(-2px)}.auth-submit span{font-size:20px}.auth-error{padding:11px 13px;border-radius:8px;background:var(--danger-bg);color:var(--danger);font-size:12px}.auth-switch{text-align:center;color:var(--muted);font-size:12px;margin:24px 0 0}.auth-switch button{border:0;background:none;color:var(--cognac-deep);font-weight:800;cursor:pointer}.auth-note{text-align:center;color:var(--muted-light);font-size:10px;margin-top:34px;line-height:1.7}.auth-brand-mobile{display:none}.account-btn{border:1px solid rgba(223,190,130,.45);background:transparent;color:#f5f0e6;border-radius:999px;padding:9px 12px;font-size:11px;font-weight:700;cursor:pointer;white-space:nowrap}.mobile-signout{display:none}
 @media(max-width:900px){.auth-page{grid-template-columns:.8fr 1.2fr}.auth-visual{padding:38px}.auth-visual h1{font-size:54px}.account-btn{display:none}.mobile-signout{display:block;border:1px solid rgba(223,190,130,.5);background:transparent;color:#f5f0e6;padding:12px;border-radius:8px;font-weight:700}}
 @media(max-width:650px){.auth-page{display:block}.auth-visual{display:none}.auth-panel{min-height:100vh;padding:35px 23px}.auth-brand-mobile{display:flex;align-items:center;gap:10px;margin-bottom:48px;font:700 20px var(--font-display)}.auth-form-wrap h2{font-size:36px}.auth-note{margin-top:28px}}
+
+/* ===========================
+   LAYOUT OVERFLOW FIXES
+   =========================== */
+.contact-grid > *,
+.pdp-grid > *,
+.dash-main,
+.dash-card,
+.dash-analytics-row > *,
+.dash-split-row > * {
+  min-width: 0;
+}
+.contact-grid .btn-sm {
+  white-space: normal;
+}
+@media (min-width: 581px) {
+  .brand-title {
+    white-space: nowrap;
+  }
+}
+@media (min-width: 901px) and (max-width: 1180px) {
+  .topbar-inner {
+    gap: 12px;
+    padding-inline: 16px;
+  }
+  .brand-sub,
+  .pill-bag-label {
+    display: none;
+  }
+  .topbar .nav-btn {
+    padding-inline: 11px;
+  }
+  .topbar .search-input-dark {
+    width: 150px;
+  }
+}

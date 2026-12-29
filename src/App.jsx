@@ -66,12 +66,8 @@ function AppShell() {
       JSON.stringify(nextUser)
     );
 
+    // Keep the current URL so a shared link opens its page after login
     setUser(nextUser);
-
-    navigate(
-      location.state?.from?.pathname || "/",
-      { replace: true }
-    );
   };
 
   // Logout
